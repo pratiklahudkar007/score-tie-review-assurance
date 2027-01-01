@@ -1,0 +1,74 @@
+{
+  "base_cases": 240,
+  "capacity": 48,
+  "scenarios": {
+    "coarse_scores": {
+      "ROBUST_TARGET": 40,
+      "TARGET_UNREACHABLE": 6,
+      "TIE_OR_LABEL_SENSITIVE": 134,
+      "bounds_cover_true_range": 180,
+      "false_robust": 0,
+      "false_unreachable": 0,
+      "id_meets": 99,
+      "id_meets_but_not_robust": 59,
+      "mean_uniform": 31.784769474507932,
+      "mean_width": 11.605555555555556
+    },
+    "fine_scores": {
+      "ROBUST_TARGET": 151,
+      "TARGET_UNREACHABLE": 29,
+      "bounds_cover_true_range": 180,
+      "false_robust": 0,
+      "false_unreachable": 0,
+      "id_meets": 151,
+      "id_meets_but_not_robust": 0,
+      "mean_uniform": 33.18888888888889,
+      "mean_width": 0.0
+    },
+    "hidden_omission": {
+      "TARGET_UNREACHABLE": 134,
+      "TIE_OR_LABEL_SENSITIVE": 46,
+      "bounds_cover_true_range": 11,
+      "false_robust": 0,
+      "false_unreachable": 128,
+      "id_meets": 0,
+      "id_meets_but_not_robust": 0,
+      "mean_uniform": 23.295767222172618,
+      "mean_width": 8.15
+    },
+    "id_shift": {
+      "ROBUST_TARGET": 40,
+      "TARGET_UNREACHABLE": 6,
+      "TIE_OR_LABEL_SENSITIVE": 134,
+      "bounds_cover_true_range": 180,
+      "false_robust": 0,
+      "false_unreachable": 0,
+      "id_meets": 140,
+      "id_meets_but_not_robust": 100,
+      "mean_uniform": 31.784769474507932,
+      "mean_width": 11.605555555555556
+    },
+    "missing_outcomes": {
+      "TIE_OR_LABEL_SENSITIVE": 180,
+      "bounds_cover_true_range": 180,
+      "false_robust": 0,
+      "false_unreachable": 0,
+      "id_meets": 0,
+      "id_meets_but_not_robust": 0,
+      "mean_uniform": null,
+      "mean_width": 30.355555555555554
+    },
+    "unknown_inventory": {
+      "HOLD_INVENTORY": 180,
+      "bounds_cover_true_range": 180,
+      "false_robust": 0,
+      "false_unreachable": 0,
+      "id_meets": 99,
+      "id_meets_but_not_robust": 59,
+      "mean_uniform": 31.784769474507932,
+      "mean_width": 11.605555555555556
+    }
+  },
+  "seeds": 180,
+  "target": 31
+}
